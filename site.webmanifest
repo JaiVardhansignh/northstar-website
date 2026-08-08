@@ -1,0 +1,18 @@
+{
+  "name": "Northstar — Become who you are meant to be",
+  "short_name": "Northstar",
+  "description": "Self improvement app for identity-based growth, discipline and habit tracking.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#05070d",
+  "theme_color": "#05070d",
+  "icons": [
+    {
+      "src": "assets/img/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

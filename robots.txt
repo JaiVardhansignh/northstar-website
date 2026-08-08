@@ -1,0 +1,10 @@
+# robots.txt for Northstar
+# Replace the sitemap URL below with your real domain after deploying.
+
+User-agent: *
+Allow: /
+
+# Keep the 404 page out of the index
+Disallow: /404.html
+
+Sitemap: https://northstar-app.com/sitemap.xml
